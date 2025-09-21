@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF1976D2</color>
+    <color name="primary_dark">#FF1565C0</color>
+    <color name="accent">#FFFF4081</color>
+    <color name="background">#FFFAFAFA</color>
+    
+    <color name="sos_button_color">#FFE53935</color>
+    <color name="alert_active_bg">#FFEF9A9A</color>
+    <color name="alert_resolved_bg">#FFA5D6A7</color>
+    <color name="alert_cancelled_bg">#FFBDBDBD</color>
+    
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
